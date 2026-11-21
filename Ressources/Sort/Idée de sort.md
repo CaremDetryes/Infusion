@@ -11,3 +11,6 @@ Reflet salvateur Lorsqu’une attaque magique vise l’utilisateur, il peut la d
 Stockage de l'ombre, foutre des trucs dans l'ombre avec une limite de poids
 
 Invocation de diablotin en pactologie
+
+
+Sort de pyrokinésie pour lamia

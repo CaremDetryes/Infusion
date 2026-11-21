@@ -5,22 +5,31 @@ Pour effectuer un jet de défense, additionnez les dés provenant de votre armur
 
 La **Facilité** du jet est de 4+.
 
-Le nombre de succès obtenus détermine les dégâts encaissés :
-- **2 succès ou plus** : l'attaque est entièrement absorbée. Vous ne subissez aucun dégât.
-- **1 succès** : l'attaque est partiellement absorbée. Vous ne subissez que la moitié des dégâts, arrondie à l'inférieur.
-- **0 succès ou moins** : la protection ne suffit pas. Vous subissez l'intégralité des dégâts de l'attaque.
-## Perce armure
+Le nombre de succès nécessaires dépend du **niveau SAB** de l'attaque :
 
-Certaines attaques possèdent la propriété **Perce armure**. Après avoir effectué votre jet de défense, réduisez le nombre de succès obtenus d'un montant égal à la valeur de **Perce armure** de l'attaque. Le nombre de succès restant détermine ensuite normalement les dégâts subis.
+| Niveau de l'attaque | Dégâts réduits de moitié           | Dégâts entièrement absorbés |
+| ------------------- | ---------------------------------- | --------------------------- |
+| Superficielle       | Ne peut pas être réduit de moitié  | 1                           |
+| Appuyée             | 1                                  | 2                           |
+| Brutale             | 2                                  | 3                           |
+En dessous, la protection ne suffit pas : vous subissez l'intégralité des dégâts. Les dégâts réduits de moitié sont arrondis à l'inférieur.
 
 > [!tip] Exemple
-> Aldric malchanceux vient de recevoir une attaque brutal avec **Perce armure 2**.
-> Il effectue donc son jet de défense :
->
-> Il obtient 3 succès. L'attaque aillant **Perce armure 2**, il retire donc **2 succès** au résultat final du jet de défense. Résultat, Aldric obtient 1 succès, il subit l'attaque partiellement.
+> Un chevalier en cotte de mailles (5 dés) est attaqué trois fois.
+> - Une attaque **Superficielle** : il lui suffit d'1 succès. Il obtient 2 succès, le coup est entièrement absorbé.
+> - Une attaque **Appuyée** : il obtient 1 succès et subit la moitié des dégâts. Un de ses dés affiche 1 : sa cotte de mailles tombe à 4 dés.
+> - Une attaque **Brutale avec Perce armure 1** : avec ses 4 dés restants, il obtient 3 succès, réduits à 2 par Perce armure. Il subit la moitié des dégâts Brutaux.
+## Perce armure
+
+Une arme dotée de la propriété **Perce armure X** réduit de X le nombre de succès du jet de défense de la cible. Le nombre de succès restant détermine ensuite normalement les dégâts subis.
+## Sorts sans niveau SAB
+
+Un sort infligeant des dégâts qui n'a pas de niveau SAB et qui demande un jet de sauvegarde impose un **jet de défense spécial** :
+- seuls les dés de **résistance** au type de dégâts du sort sont lancés, sans armure ni parade ;
+- le nombre de succès à obtenir est celui d'une attaque **Appuyée** : 1 succès pour réduire de moitié, 2 pour tout absorber.
 ## Dégradation des armures
 
-Les armures finissent par s'user sous les coups répétés. Lors d'un jet de défense, si au moins **un dé affiche un résultat de 1**, l'armure subit un dégât. Chaque dégât d'armure réduit de **1 dé** les jets de défense qu'elle procure.
+Lors d'un jet de défense, si au moins **un dé affiche un résultat de 1**, l'armure subit un dégât et perd **1 dé**. Une armure ne peut pas perdre plus d'un dé par attaque subie.
 
 Une armure dont la valeur tombe à **0 dé** est considérée comme **brisée**. Elle ne fournit plus aucune protection et ne peut plus être réparée. Jusqu'à ce seuil, les dégâts d'armure peuvent être réparés par les moyens appropriés, avec les ressources disponibles.
 ### Résistances et Vulnérabilités

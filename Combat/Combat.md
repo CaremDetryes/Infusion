@@ -19,6 +19,16 @@ Une réaction est une action effectuée en dehors de votre tour, généralement 
 
 L'esquive doit être déclarée **avant le jet d'attaque adverse**. Effectuez un jet de **Vivacité**. Chaque succès obtenu augmente le **Challenge** de l'attaque d'autant. Une esquive réussie peut ainsi transformer une attaque normalement facile en une manœuvre beaucoup plus difficile à réaliser.
 
+**Esquives multiples.** Esquiver plusieurs attaques demande un effort croissant : chaque esquive au-delà de la première se fait avec un **désavantage**, et ce malus est cumulatif. Le compte repart à zéro au début de votre tour.
+
+> [!tip] Exemple
+> Aldric, sans armure, a 4 en Vivacité (Facilité 4+). Trois bandits l'attaquent avant son prochain tour.
+> - 1re esquive à **4+** : il ajoute en moyenne **+2** au Challenge.
+> - 2e esquive à **5+** : en moyenne **+1,3**.
+> - 3e esquive à **6+** : en moyenne **+0,7**.
+>
+> Il a dépensé ses 3 actions du prochain tour pour se défendre. Une armure qui impose un désavantage aux jets de Vivacité s'ajoute à ce malus. La Facilité ne dépasse jamais 6+ : au-delà, seuls les 6 réussissent.
+
 > [!warning] **Attention** 
 Certains types de dégâts ne peuvent pas être évités par une esquive. C'est notamment le cas des dégâts de **Force**, **Psychiques** et de **Poison**.
 ### Parade
@@ -53,14 +63,13 @@ L'échelle **SAB** détermine la violence d'une attaque :
 
 > **Superficielle → Appuyée → Brutale**
 
-> **Superficielle :**
-> Une attaque superficielle inflige : **Force de l'attaquant + dégâts de base de l'arme**
-> ---
-> **Appuyée :**
-> Une attaque appuyée inflige : **Force de l'attaquant + (2 × dégâts de base de l'arme)**
-> ---
-> **Brutale :**
-> Une attaque brutale inflige : **Force de l'attaquant + (3 × dégâts de base de l'arme)**
+| Niveau        | Attaque au corps à corps                                | Attaque à distance               |
+| ------------- | ------------------------------------------------------- | -------------------------------- |
+| Superficielle | Force de l'attaquant + dégâts de base de l'arme         | Dégâts de base de l'arme         |
+| Appuyée       | Force de l'attaquant + (2 × dégâts de base de l'arme)   | 2 × dégâts de base de l'arme     |
+| Brutale       | Force de l'attaquant + (3 × dégâts de base de l'arme)   | 3 × dégâts de base de l'arme     |
+
+La Force de l'attaquant ne s'ajoute jamais aux dégâts d'une attaque à distance : la puissance d'un tir vient de l'arme, pas du bras qui la tient.
 
 > [!warning] Attention !
 > Une attaque ne peut pas dépasser le niveau **Brutale**, sauf règle spéciale.
@@ -89,26 +98,25 @@ Son attaque reste donc **Superficielle** et inflige ses dégâts normaux.
 
 Les attaques à distance reposent davantage sur la précision que sur la puissance brute. Pour effectuer une attaque à distance, réalisez normalement votre **jet d'Art Martial**, puis lancez un **dé de Précision (d12)**. Le résultat du dé de Précision détermine directement le niveau de dégâts sur l'échelle **SAB** :
 
-|Résultat du d12|Niveau SAB|
-|---|---|
-|1 à 4|Superficielle|
-|5 à 8|Appuyée|
-|9 à 12 ou plus|Brutale|
-L'attaque doit toujours réussir son jet d'Art Martial pour toucher la cible.
+| Résultat du d12 | Niveau SAB    |
+| --------------- | ------------- |
+| 1 à 6           | Superficielle |
+| 7 à 10          | Appuyée       |
+| 11 ou plus      | Brutale       |
+
+L'attaque doit toujours réussir son jet d'Art Martial pour toucher la cible. Une attaque Brutale à distance représente un tir qui trouve le point faible de la cible.
 ### Précision
 
 Les succès obtenus au-delà du Challenge requis représentent la qualité du tir. Chaque **succès excédentaire** obtenu sur le jet d'Art Martial accorde un **bonus de +1** au résultat du dé de Précision. Ainsi, un tireur expérimenté augmentera ses chances d'infliger des dégâts plus importants grâce à sa maîtrise de l'arme.
 
-> [!tip] Exemple  
-> Lyra effectue un tir à l'arc avec un jet d'Art Martial de **5 dés** contre un **Challenge de 1**.
-> 
-> Elle obtient **3 succès**.
-> 
-> Le premier succès permet de toucher sa cible. Les **2 succès restants** sont considérés comme des succès excédentaires.
-> 
-> Lyra lance ensuite son **dé de Précision** et obtient un **6**. Grâce à ses 2 succès excédentaires, le résultat est porté à **8**. Son attaque inflige donc des dégâts **Appuyés**.
-> 
-> Si elle avait obtenu un **8** sur son dé de Précision, le bonus l'aurait porté à **10**, ce qui aurait produit une attaque **Brutale**.
+> [!tip] Exemple
+> Lyra tire à l'arc long (dégâts 5) avec un jet d'Art Martial de **5 dés** contre un **Challenge de 1**.
+>
+> Elle obtient **3 succès**. Le premier succès permet de toucher sa cible. Les **2 succès restants** sont considérés comme des succès excédentaires.
+>
+> Lyra lance ensuite son **dé de Précision** et obtient un **6**. Grâce à ses 2 succès excédentaires, le résultat est porté à **8**. Son attaque est donc **Appuyée** et inflige 2 × 5 = **10 dégâts**.
+>
+> Si elle avait obtenu un **9** sur son dé de Précision, le bonus l'aurait porté à **11** : une attaque **Brutale** de 3 × 5 = **15 dégâts**. Sa flèche aurait trouvé une faille dans la garde de son adversaire.
 
 # Initiative
 L'initiative représente l'ordre des tours en combat. Pour déterminer l'initiative d'un personnage, il fait un jet de Vivacité sans challenge définie. le nombre de succès détermine son initiative. Quand il y a une égalité entre les joueurs, ils décident de l'ordre.

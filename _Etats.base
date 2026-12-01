@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("Latos - Infusion/Infusion/Ressources/Etats")
+views:
+  - type: table
+    name: Tableau
+    order:
+      - file.name
+      - Cumulable ?
+      - Jet de sauvegarde
+    sort:
+      - property: file.name
+        direction: ASC

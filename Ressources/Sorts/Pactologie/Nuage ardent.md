@@ -15,6 +15,6 @@ Degré d'amplification:
 **Dégâts** : 
 **Type de dégât** : Feu
 ### Description
-Nuage de feu qui aveugle l'ennemi et fait des dégâts de feu
+Nuage de feu qui [[Aveuglé|aveugle]] l'ennemi et fait des dégâts de feu
 ### Amplifications
 - ...

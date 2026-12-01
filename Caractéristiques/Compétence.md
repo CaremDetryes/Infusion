@@ -4,7 +4,7 @@ Chaque Compétence est associé à un ou plusieurs Attribut, cela permet de calc
 
 Pour établir la facilité du jet, on prends toujours la facilité du jet à effectué.
 > [!tip] Exemple
-> Un personnage qui fait un jets de [[Persuasion]], qu'il ait ou non un niveau dans la compétence, ce basera quand même sur le niveau de facilité de la compétence. Dans le cas d'un jets d'attribut, on utilise la facilité de l'attribut.
+> Un personnage qui fait un jets de [[Latos - Infusion/Infusion/Ressources/Compétences/Social/Persuasion]], qu'il ait ou non un niveau dans la compétence, ce basera quand même sur le niveau de facilité de la compétence. Dans le cas d'un jets d'attribut, on utilise la facilité de l'attribut.
 
 > [!info] La facilité d'une Compétence commence à 5+.
 ## Aide et Synergie
@@ -15,7 +15,7 @@ Un personnage peut assister un autre personnage dans la réalisation d'une actio
 Un personnage peut combiner plusieurs de ses compétences lorsqu'elles sont toutes pertinentes pour l'action entreprise. Cette utilisation conjointe est appelée une **synergie**.
 
 > [!tip] Exemple
-Un personnage peut utiliser [[Persuasion]] pour convaincre un interlocuteur tout en s'appuyant sur [[Mensonge]] pour rendre son discours plus crédible. De même, une enquête peut bénéficier à la fois des compétences [[Observation]] et **Connaissance du milieu criminel**.
+Un personnage peut utiliser [[Latos - Infusion/Infusion/Ressources/Compétences/Social/Persuasion]] pour convaincre un interlocuteur tout en s'appuyant sur [[Mensonge]] pour rendre son discours plus crédible. De même, une enquête peut bénéficier à la fois des compétences [[Latos - Infusion/Infusion/Ressources/Compétences/Spécial/Observation]] et **Connaissance du milieu criminel**.
 
 ---
 Le MJ détermine si une aide ou une synergie est pertinente.

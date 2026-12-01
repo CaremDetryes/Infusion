@@ -13,7 +13,7 @@ Degré d'amplification: 2
 ### Description
 Vous tentez de prendre le contrôle de l'esprit d'une créature que vous pouvez voir à portée.
 
-La cible doit réussir un **jet de sauvegarde de Volonté**. En cas d'échec, elle passe sous votre contrôle pour toute la durée du sort. Elle agit alors selon vos ordres, dans la limite de ses capacités.
+La cible doit réussir un **jet de sauvegarde de Volonté**. En cas d'échec, elle est [[Contrôlé|contrôlée]] sous vos ordres dans la limite de ses capacités pour toute la durée du sort. 
 
 La créature peut refaire le jet de sauvegarde de Volonté à la fin de chacun de ces tours.
 ### Amplifications
